@@ -1,0 +1,2 @@
+import{i}from"./samplingField-Bs-8rUmZ.js";function t(i){let t={fx:i.fx,fy:i.fy,hz:i.fieldHz,phase:0,amp:1};return{a:t,b:{...t,fx:i.bx}}}function n(n,r){let{a:e,b:a}=t(n),o=n.density,s=i(e,o,r),c=i(a,o,r),l=[`i,j,x_m,y_m,t_s,density_per_m,fx_A_cycles_per_m,fx_B_cycles_per_m,fy_cycles_per_m,frequency_Hz,A,B,abs_diff`];for(let i=0,t=0;i<=o;i++)for(let n=0;n<=o;n++,t++){let u=s[t],d=c[t];l.push([n,i,n/o,i/o,r,o,e.fx,a.fx,e.fy,e.hz,u,d,Math.abs(u-d)].join(`,`))}return`﻿`+l.join(`\r
+`)}export{n as fieldCsv,t};
